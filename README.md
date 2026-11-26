@@ -9,6 +9,8 @@
 <p align="center">
   <a href="https://www.linkedin.com/in/parmpal-ai"><img src="https://img.shields.io/badge/LinkedIn-parmpal--ai-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
   <a href="mailto:parmpal.ai@gmail.com"><img src="https://img.shields.io/badge/Email-parmpal.ai%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+  <a href="https://www.upwork.com/freelancers/~017d39b323a0f0296e"><img src="https://img.shields.io/badge/Upwork-Hire%20me-6FDA44?style=for-the-badge&logo=upwork&logoColor=white" alt="Upwork"/></a>
+  <a href="https://stackoverflow.com/users/8861329/parmpal-singh-gill"><img src="https://img.shields.io/badge/Stack%20Overflow-Profile-F58025?style=for-the-badge&logo=stackoverflow&logoColor=white" alt="Stack Overflow"/></a>
   <a href="https://aichunks.com/"><img src="https://img.shields.io/badge/Lead%20AI%20Engineer-AIChunks-111111?style=for-the-badge" alt="AIChunks"/></a>
 </p>
 
@@ -91,5 +93,5 @@
 
 <p align="center">
   <b>💬 Building something with LLMs, RAG or agents? I'd love to hear about it.</b><br/>
-  <a href="https://www.linkedin.com/in/parmpal-ai">LinkedIn</a> · <a href="mailto:parmpal.ai@gmail.com">parmpal.ai@gmail.com</a>
+  <a href="https://www.linkedin.com/in/parmpal-ai">LinkedIn</a> · <a href="https://www.upwork.com/freelancers/~017d39b323a0f0296e">Upwork</a> · <a href="https://stackoverflow.com/users/8861329/parmpal-singh-gill">Stack Overflow</a> · <a href="mailto:parmpal.ai@gmail.com">parmpal.ai@gmail.com</a>
 </p>
